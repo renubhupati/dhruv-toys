@@ -1,0 +1,226 @@
+export interface Letter {
+  id: string
+  letter: string
+  phonetic: string
+  word: string
+  emoji: string
+  color: string
+}
+
+export const letters: Letter[] = [
+  {
+    id: 'a',
+    letter: 'A',
+    phonetic: 'ahh',
+    word: 'Apple',
+    emoji: '🍎',
+    color: 'bg-pastel-coral',
+  },
+  {
+    id: 'b',
+    letter: 'B',
+    phonetic: 'buh',
+    word: 'Ball',
+    emoji: '⚽',
+    color: 'bg-pastel-blue',
+  },
+  {
+    id: 'c',
+    letter: 'C',
+    phonetic: 'kuh',
+    word: 'Cat',
+    emoji: '🐱',
+    color: 'bg-pastel-pink',
+  },
+  {
+    id: 'd',
+    letter: 'D',
+    phonetic: 'duh',
+    word: 'Dog',
+    emoji: '🐕',
+    color: 'bg-pastel-orange',
+  },
+  {
+    id: 'e',
+    letter: 'E',
+    phonetic: 'eh',
+    word: 'Elephant',
+    emoji: '🐘',
+    color: 'bg-pastel-purple',
+  },
+  {
+    id: 'f',
+    letter: 'F',
+    phonetic: 'fff',
+    word: 'Fish',
+    emoji: '🐟',
+    color: 'bg-pastel-blue',
+  },
+  {
+    id: 'g',
+    letter: 'G',
+    phonetic: 'guh',
+    word: 'Grape',
+    emoji: '🍇',
+    color: 'bg-pastel-purple',
+  },
+  {
+    id: 'h',
+    letter: 'H',
+    phonetic: 'huh',
+    word: 'House',
+    emoji: '🏠',
+    color: 'bg-pastel-yellow',
+  },
+  {
+    id: 'i',
+    letter: 'I',
+    phonetic: 'ih',
+    word: 'Ice cream',
+    emoji: '🍦',
+    color: 'bg-pastel-pink',
+  },
+  {
+    id: 'j',
+    letter: 'J',
+    phonetic: 'juh',
+    word: 'Juice',
+    emoji: '🧃',
+    color: 'bg-pastel-orange',
+  },
+  {
+    id: 'k',
+    letter: 'K',
+    phonetic: 'kuh',
+    word: 'Kite',
+    emoji: '🪁',
+    color: 'bg-pastel-mint',
+  },
+  {
+    id: 'l',
+    letter: 'L',
+    phonetic: 'lll',
+    word: 'Lion',
+    emoji: '🦁',
+    color: 'bg-pastel-yellow',
+  },
+  {
+    id: 'm',
+    letter: 'M',
+    phonetic: 'mmm',
+    word: 'Moon',
+    emoji: '🌙',
+    color: 'bg-pastel-lavender',
+  },
+  // Extended letters (N-Z) - can be enabled later
+  {
+    id: 'n',
+    letter: 'N',
+    phonetic: 'nnn',
+    word: 'Nose',
+    emoji: '👃',
+    color: 'bg-pastel-coral',
+  },
+  {
+    id: 'o',
+    letter: 'O',
+    phonetic: 'oh',
+    word: 'Orange',
+    emoji: '🍊',
+    color: 'bg-pastel-orange',
+  },
+  {
+    id: 'p',
+    letter: 'P',
+    phonetic: 'puh',
+    word: 'Panda',
+    emoji: '🐼',
+    color: 'bg-pastel-green',
+  },
+  {
+    id: 'q',
+    letter: 'Q',
+    phonetic: 'kwuh',
+    word: 'Queen',
+    emoji: '👸',
+    color: 'bg-pastel-purple',
+  },
+  {
+    id: 'r',
+    letter: 'R',
+    phonetic: 'rrr',
+    word: 'Rainbow',
+    emoji: '🌈',
+    color: 'bg-pastel-pink',
+  },
+  {
+    id: 's',
+    letter: 'S',
+    phonetic: 'sss',
+    word: 'Sun',
+    emoji: '☀️',
+    color: 'bg-pastel-yellow',
+  },
+  {
+    id: 't',
+    letter: 'T',
+    phonetic: 'tuh',
+    word: 'Tree',
+    emoji: '🌳',
+    color: 'bg-pastel-green',
+  },
+  {
+    id: 'u',
+    letter: 'U',
+    phonetic: 'uh',
+    word: 'Umbrella',
+    emoji: '☂️',
+    color: 'bg-pastel-blue',
+  },
+  {
+    id: 'v',
+    letter: 'V',
+    phonetic: 'vvv',
+    word: 'Van',
+    emoji: '🚐',
+    color: 'bg-pastel-mint',
+  },
+  {
+    id: 'w',
+    letter: 'W',
+    phonetic: 'wuh',
+    word: 'Water',
+    emoji: '💧',
+    color: 'bg-pastel-blue',
+  },
+  {
+    id: 'x',
+    letter: 'X',
+    phonetic: 'ks',
+    word: 'X-ray',
+    emoji: '🩻',
+    color: 'bg-pastel-lavender',
+  },
+  {
+    id: 'y',
+    letter: 'Y',
+    phonetic: 'yuh',
+    word: 'Yellow',
+    emoji: '💛',
+    color: 'bg-pastel-yellow',
+  },
+  {
+    id: 'z',
+    letter: 'Z',
+    phonetic: 'zzz',
+    word: 'Zebra',
+    emoji: '🦓',
+    color: 'bg-pastel-purple',
+  },
+]
+
+// Get only A-M for initial focus
+export const primaryLetters = letters.slice(0, 13)
+
+// Get all letters
+export const allLetters = letters
